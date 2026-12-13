@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "create_aeronautics",
+  "version": "${version}",
+  "name": "Create Aeronautics Fabric",
+  "description": "Standalone Fabric 26.4 reconstruction of Create Aeronautics (Simulated, Aeronautics, Offroad) with rigid-body airship physics, hot-air buoyancy, propellers, kinetic shafts, and wheeled vehicles.",
+  "authors": [
+    "Community Reconstruction (Original: The Simulated Team / Creators of Aeronautics)"
+  ],
+  "contact": {
+    "sources": "https://github.com/Creators-of-Aeronautics/Simulated-Project"
+  },
+  "license": "MIT",
+  "icon": "assets/create_aeronautics/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.aeronautics.fabric.CreateAeronauticsFabric"
+    ],
+    "client": [
+      "dev.aeronautics.fabric.client.CreateAeronauticsClient"
+    ]
+  },
+  "mixins": [
+    "create_aeronautics.mixins.json",
+    {
+      "config": "create_aeronautics.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

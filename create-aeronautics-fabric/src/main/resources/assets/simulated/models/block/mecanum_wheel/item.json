@@ -1,0 +1,25 @@
+﻿{
+	"parent": "block/block",
+	"ambientocclusion": false,
+	"textures": {
+		"axis": "minecraft:block/iron_block",
+		"axis_top": "minecraft:block/iron_block",
+		"mecanum_wheel": "simulated:block/mecanum_wheel",
+		"particle": "minecraft:block/iron_block"
+	},
+	"loader": "neoforge:obj",
+	"flip_v": true,
+	"model": "simulated:models/block/mecanum_wheel/item.obj",
+	"display": {
+		"gui": {
+			"rotation": [ 30, 225, 0 ],
+			"translation": [ 0, 0, 0],
+			"scale":[ 0.4, 0.4, 0.4 ]
+		},
+		"fixed": {
+			"rotation": [ 90, 0, 0 ],
+			"translation": [ 0, 0, 0],
+			"scale":[ 0.45, 0.45, 0.45 ]
+		}
+	}
+}

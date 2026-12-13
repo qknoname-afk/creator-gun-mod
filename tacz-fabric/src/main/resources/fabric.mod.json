@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "tacz_fabric",
+  "version": "${version}",
+  "name": "Timeless and Classics Zero (TACZ) Fabric",
+  "description": "Standalone Fabric 26.4 reconstruction of Timeless and Classics Zero (TACZ) featuring kinetic ballistics, recoil curves, fire modes, chamber & bolt mechanics, modular attachments, animation state machine, HUD/ADS scope rendering, and TACZ gunpack loader.",
+  "authors": [
+    "Community Reconstruction (Original: MCModderAnchor / TACZ Team)"
+  ],
+  "contact": {
+    "sources": "https://github.com/MCModderAnchor/TACZ"
+  },
+  "license": "GPL-3.0-only",
+  "icon": "assets/tacz_fabric/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.tacz.fabric.TaczFabric"
+    ],
+    "client": [
+      "com.tacz.fabric.client.TaczFabricClient"
+    ]
+  },
+  "mixins": [
+    "tacz_fabric.mixins.json",
+    {
+      "config": "tacz_fabric.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

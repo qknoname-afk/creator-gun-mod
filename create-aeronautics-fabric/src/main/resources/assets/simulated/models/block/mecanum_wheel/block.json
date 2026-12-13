@@ -1,0 +1,13 @@
+﻿{
+	"parent": "block/block",
+	"ambientocclusion": false,
+	"textures": {
+		"axis": "minecraft:block/iron_block",
+		"axis_top": "minecraft:block/iron_block",
+		"mecanum_wheel": "simulated:block/mecanum_wheel",
+		"particle": "minecraft:block/iron_block"
+	},
+	"loader": "neoforge:obj",
+	"flip_v": true,
+	"model": "simulated:models/block/mecanum_wheel/block.obj"
+}

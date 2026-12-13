@@ -1,0 +1,32 @@
+﻿{
+    "gun_shoot_sniper":  {
+                             "sounds":  [
+                                            "tacz_fabric:gun_shoot_sniper"
+                                        ]
+                         },
+    "gun_reload":  {
+                       "sounds":  [
+                                      "tacz_fabric:gun_reload"
+                                  ]
+                   },
+    "gun_headshot":  {
+                         "sounds":  [
+                                        "tacz_fabric:gun_headshot"
+                                    ]
+                     },
+    "gun_shoot_rifle":  {
+                            "sounds":  [
+                                           "tacz_fabric:gun_shoot_rifle"
+                                       ]
+                        },
+    "gun_dry_fire":  {
+                         "sounds":  [
+                                        "tacz_fabric:gun_dry_fire"
+                                    ]
+                     },
+    "gun_shoot_silence":  {
+                              "sounds":  [
+                                             "tacz_fabric:gun_shoot_silence"
+                                         ]
+                          }
+}
